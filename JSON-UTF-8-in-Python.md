@@ -1,8 +1,20 @@
 ## Python 3
 
 ```py
-json.dumps({"message":"ąęśćółŁÓŁŚ"}, ensure_ascii=False)
+NexssStdout = json.dumps(parsedJson, ensure_ascii=False).encode('utf8','surrogateescape')
+# STDOUT
+print(NexssStdout.decode('utf8','surrogateescape'))
+
 ```
 ## Python 2
 
-todo
+```py
+reload(sys)
+sys.setdefaultencoding('utf8')
+
+parsedJson["test"] = "test"
+
+NexssStdout = json.dumps(parsedJson, ensure_ascii=False)
+
+print(NexssStdout)
+```
