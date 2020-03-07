@@ -11,10 +11,9 @@ os.open(logfile, os.O_WRONLY)
 # Some program/outputs here like blender operations etc etc
 
 # disable output redirection
-NexssStdout = json.JSONEncoder().encode(parsedJson)
-# os.close(1)
-# os.dup(old)
-# os.close(old)
+os.close(1)
+os.dup(old)
+os.close(old)
 ```
 
 Also this is possible
